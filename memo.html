@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Memo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="memo.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Memos</h1>
+        </header>
+
+        <section class="input-section">
+            <textarea id="memo-input" placeholder="새로운 메모를 입력하세요... (Ctrl+Enter로 저장)"></textarea>
+            <button id="add-btn">추가하기</button>
+        </section>
+
+        <section class="memos-section">
+            <div id="memos-container" class="memos-grid">
+                <!-- Memos will be rendered here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="memo.js"></script>
+</body>
+</html>
